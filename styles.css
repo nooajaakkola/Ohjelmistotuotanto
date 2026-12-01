@@ -316,10 +316,6 @@ form .button {
 
 
 /* ---------- FAQ ---------- */
-
-
-
-/* ---------- FAQ (paste at the end of styles.css, before or after the Mobile block) ---------- */
  
 nav a[aria-current="page"] {
     color: var(--highlight);
@@ -339,12 +335,26 @@ nav a[aria-current="page"] {
     margin-bottom: 3rem;
 }
  
-.faq-group h3 {
-    color: var(--highlight);
+#faq .content h1 {
+    font-size: 2.8rem;
     font-weight: 400;
+    margin: 0.5rem 0 1rem;
+}
+
+#faq .faq-group h2 {
+    font-size: 1.17em;
+    font-weight: 400;
+    color: var(--highlight);
     margin: 0 0 1rem;
     padding-bottom: 0.5rem;
     border-bottom: 1px solid var(--accent);
+}
+
+#faq .faq-cta h2 {
+    font-size: 1.5em;
+    font-weight: 400;
+    margin: 0 0 0.5rem;
+
 }
  
 details {
@@ -406,9 +416,6 @@ details p {
     background: var(--surface);
 }
  
-.faq-cta h3 {
-    margin: 0 0 0.5rem;
-}
  
 .faq-cta p {
     margin: 0 0 1.5rem;
